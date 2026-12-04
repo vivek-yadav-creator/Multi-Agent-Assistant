@@ -1,0 +1,23 @@
+{
+  "completed_queries": 100,
+  "dataset_queries": 100,
+  "remaining_queries": 0,
+  "routed_total_cost_usd": 0.08312644,
+  "baseline_total_cost_usd": 0.1149171,
+  "cost_savings_percent": 27.66,
+  "routed_total_latency_sec": 1382.245,
+  "baseline_total_latency_sec": 1912.386,
+  "latency_savings_percent": 27.72,
+  "routed_average_cost_per_query_usd": 0.00083126,
+  "baseline_average_cost_per_query_usd": 0.00114917,
+  "routed_average_latency_sec": 13.822,
+  "baseline_average_latency_sec": 19.124,
+  "routed_tokens_in": 81231,
+  "routed_tokens_out": 113561,
+  "baseline_tokens_in": 84775,
+  "baseline_tokens_out": 125385,
+  "cheap_subquestions": 165,
+  "strong_subquestions": 86,
+  "openrouter_fallback_research_calls": 11,
+  "truncated_routed_research_answers": 3
+}
