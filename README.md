@@ -165,7 +165,7 @@ The routed pipeline was benchmarked against an always-strong-model baseline usin
 
 Both approaches receive the same planner-generated sub-questions for each query, helping maintain a consistent comparison.
 
-\<details> \<summary>\<strong>Latest benchmark summary\</strong>\</summary>
+<details> <summary><strong>Latest benchmark summary</strong></summary>
 
 | Measurement                          |  Routed Pipeline | Always-Strong Baseline |
 | ------------------------------------ | ---------------: | ---------------------: |
@@ -177,18 +177,18 @@ Both approaches receive the same planner-generated sub-questions for each query,
 | Input Tokens                         |           81,231 |                 84,775 |
 | Output Tokens                        |          113,561 |                125,385 |
 
-\</details>
+</details>
 
 ### Key Results
 
-\<details> \<summary>\<strong>Cost and latency comparison\</strong>\</summary>
+<details> <summary><strong>Cost and latency comparison</strong></summary>
 
 | Metric                                  |     Result |
 | --------------------------------------- | ---------: |
 | Estimated Cost Savings                  | **27.66%** |
 | Cumulative Model-Call Latency Reduction | **27.72%** |
 
-\</details>
+</details>
 
 ### Routing Statistics
 
@@ -390,7 +390,7 @@ The benchmark can continue from the remaining unfinished queries instead of repe
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/vivek-yadav-creator/Multi-Agent-Assitant.git
+git clone https://github.com/vivek-yadav-creator/Multi-Agent-Assistant.git
 cd Multi-Model
 ```
 
